@@ -156,7 +156,41 @@ As a **logged-in user**, I want to **be able to make bookshelves**, so that I ca
     *   With the /vaults/:id route
 
 
+[](#reviews)Reviews/Read Status
+-----------------
+
+As a **logged-in user**, I want to **review a book**, so that I can **share my thoughts on it**.
+
+### [](#questions)Questions
+
+*   Can a logged out user make a review?
+    *   No
+*   Can a user review any book?
+    *   Yes
+*   What does a book review contain?
+    *   A rating of 1-10, and an optional written review to elaborate
+*   How do I mark that I have read/am planning to read a book?
+    *   Any book in a bookshelf can be marked as unread, planning to read, or read.
+
+[](#books)Books
+-----------------
+
+As a **logged-in user**, I want to **see all the books on the site**, so that I can **use the other features of the app**.
+
+### [](#questions)Questions
+
+*   Can a logged out user see the books?
+    *   Yes
+*   Can a logged out user add a book to a bookshelf (or use other features like rating)?
+    *   No
+*   What route should be used?
+    *   The /books route
+*   What route should be used to view more details about an individual book?
+    *   The /books/:id route
 
 
-Fill out rest of features
+
+
+
+Fill out acceptance criteria and flesh out the questions
 
