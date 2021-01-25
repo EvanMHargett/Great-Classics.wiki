@@ -75,7 +75,7 @@ Database Schema
 | `bookId` | integer | not null, foreign key |
 | `userId` | integer | not null , foreign key  |
 | `score` | integer | not null, min 1, max 10 |
-| `context` | text |  |
+| `content` | text |  |
 | `createdAt` | datetime | not null |
 | `updatedAt` | datetime | not null |
 
