@@ -50,7 +50,7 @@ Database Schema
 *   Sequelize `belongsToMany` `Books` through `BookshelveBooks`
 
 
-[](#BookshelveBooks)`BookshelveBooks (Join Table)`
+[](#BookshelfBooks)`BookshelfBooks (Join Table)`
 -------------------
 
 | column name | data type | details |
