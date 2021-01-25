@@ -7,7 +7,6 @@ Minimum Viable Product Feature List
 * Users can use a demo login to try the site
 ### 3. Books
 * Logged in save books into bookshelves
-* Logged in users can delete existing questions
 ### 4. Bookshelves
 * Logged in users can make bookshelves they can view later
 * Logged in users add/remove books to/from their bookshelves
