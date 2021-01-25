@@ -79,6 +79,7 @@ Database Schema
 | `createdAt` | datetime | not null |
 | `updatedAt` | datetime | not null |
 
+*   `content` is an optional written review
 *   `userId` references `Users` table
 *   `bookId` references `Books` table
 *   Sequelize `belongsTo` `Users` association
