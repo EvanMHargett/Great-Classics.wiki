@@ -185,8 +185,7 @@ As a **logged-in user**, I want to **see all the books on the site**, so that I 
     *   No
 *   What route should be used?
     *   The /books route
-*   What route should be used to view more details about an individual book?
-    *   The /books/:id route
+
 
 
 
