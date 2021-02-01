@@ -192,5 +192,4 @@ As a **logged-in user**, I want to **see all the books on the site**, so that I 
 
 
 
-Fill out acceptance criteria and flesh out the questions
 
